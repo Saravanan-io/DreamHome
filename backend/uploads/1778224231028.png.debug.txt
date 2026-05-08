@@ -1,0 +1,148 @@
+Model: gemini-flash-latest
+Response:
+{
+  "project": {
+    "width": 30,
+    "height": 50
+  },
+  "rooms": [
+    {
+      "name": "Toilet",
+      "x": 0.75,
+      "y": 0.75,
+      "width": 7,
+      "height": 4.625,
+      "type": "toilet"
+    },
+    {
+      "name": "Open Area",
+      "x": 8.5,
+      "y": 0.75,
+      "width": 21,
+      "height": 4.625,
+      "type": "open_space"
+    },
+    {
+      "name": "Bed Room 1",
+      "x": 0.75,
+      "y": 6.125,
+      "width": 14,
+      "height": 12,
+      "type": "bedroom"
+    },
+    {
+      "name": "Bed Room 2",
+      "x": 15.5,
+      "y": 6.125,
+      "width": 13.75,
+      "height": 12,
+      "type": "bedroom"
+    },
+    {
+      "name": "Toilet 2",
+      "x": 0.75,
+      "y": 18.875,
+      "width": 5.875,
+      "height": 7.5,
+      "type": "toilet"
+    },
+    {
+      "name": "Hall",
+      "x": 7.375,
+      "y": 18.875,
+      "width": 22.25,
+      "height": 12,
+      "type": "living"
+    },
+    {
+      "name": "Wash",
+      "x": 0.75,
+      "y": 27.125,
+      "width": 6.25,
+      "height": 8,
+      "type": "utility"
+    },
+    {
+      "name": "Kitchen",
+      "x": 7.75,
+      "y": 31.625,
+      "width": 10.5,
+      "height": 10.25,
+      "type": "kitchen"
+    },
+    {
+      "name": "Store",
+      "x": 0.75,
+      "y": 35.875,
+      "width": 6.25,
+      "height": 5.25,
+      "type": "storage"
+    },
+    {
+      "name": "Puja",
+      "x": 25.25,
+      "y": 31.625,
+      "width": 4,
+      "height": 4.5,
+      "type": "puja"
+    },
+    {
+      "name": "Porch",
+      "x": 18.25,
+      "y": 36.875,
+      "width": 11,
+      "height": 12.375,
+      "type": "portico"
+    },
+    {
+      "name": "Staircase",
+      "x": 0.75,
+      "y": 41.875,
+      "width": 17.5,
+      "height": 7.375,
+      "type": "stairs"
+    }
+  ],
+  "walls": [
+    {"start": [0, 0], "end": [30, 0], "thickness": 0.75},
+    {"start": [30, 0], "end": [30, 50], "thickness": 0.75},
+    {"start": [30, 50], "end": [0, 50], "thickness": 0.75},
+    {"start": [0, 50], "end": [0, 0], "thickness": 0.75},
+    {"start": [0, 5.375], "end": [30, 5.375], "thickness": 0.375},
+    {"start": [8.125, 0], "end": [8.125, 5.375], "thickness": 0.375},
+    {"start": [0, 18.5], "end": [30, 18.5], "thickness": 0.375},
+    {"start": [15.125, 5.375], "end": [15.125, 18.5], "thickness": 0.375},
+    {"start": [7, 18.5], "end": [7, 31.25], "thickness": 0.375},
+    {"start": [0, 26.75], "end": [7, 26.75], "thickness": 0.375},
+    {"start": [0, 35.5], "end": [7, 35.5], "thickness": 0.375},
+    {"start": [0, 41.5], "end": [18.25, 41.5], "thickness": 0.375},
+    {"start": [18.25, 31.25], "end": [18.25, 50], "thickness": 0.375},
+    {"start": [7, 31.25], "end": [30, 31.25], "thickness": 0.375},
+    {"start": [24.875, 31.25], "end": [24.875, 36.5], "thickness": 0.375},
+    {"start": [24.875, 36.5], "end": [30, 36.5], "thickness": 0.375}
+  ],
+  "doors": [
+    {"x": 18.25, "y": 33, "width": 3.5, "is_main": true, "dir": "y"},
+    {"x": 6, "y": 5.375, "width": 2.5, "dir": "x"},
+    {"x": 15.5, "y": 5.375, "width": 3, "dir": "x"},
+    {"x": 12, "y": 18.5, "width": 3, "dir": "x"},
+    {"x": 16, "y": 18.5, "width": 3, "dir": "x"},
+    {"x": 7, "y": 24, "width": 2.5, "dir": "y"},
+    {"x": 7.5, "y": 31.25, "width": 3, "dir": "x"},
+    {"x": 18.25, "y": 38, "width": 3, "dir": "y"},
+    {"x": 23, "y": 31.25, "width": 2, "dir": "x"}
+  ],
+  "windows": [
+    {"x": 22, "y": 5.375, "width": 4, "dir": "x"},
+    {"x": 30, "y": 12, "width": 4, "dir": "y"},
+    {"x": 30, "y": 25, "width": 4, "dir": "y"},
+    {"x": 12, "y": 41.5, "width": 3, "dir": "x"},
+    {"x": 0, "y": 12, "width": 3, "dir": "y"},
+    {"x": 0, "y": 22, "width": 2, "dir": "y"}
+  ],
+  "furnitures": [
+    {"type": "kitchen_platform", "x": 7.75, "y": 31.625, "width": 10.5, "height": 2, "rotation": 0},
+    {"type": "wc", "x": 1.5, "y": 1.5, "width": 1.5, "height": 2, "rotation": 0},
+    {"type": "wc", "x": 1.5, "y": 19.5, "width": 1.5, "height": 2, "rotation": 0}
+  ]
+}

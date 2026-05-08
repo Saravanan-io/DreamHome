@@ -1,0 +1,125 @@
+Model: gemini-flash-latest
+Response:
+{
+  "project": {
+    "width": 26,
+    "height": 32,
+    "unit": "feet",
+    "orientation": "West face"
+  },
+  "rooms": [
+    {
+      "name": "Bedroom 1",
+      "x": 0.75,
+      "y": 0.75,
+      "width": 10.25,
+      "height": 11.0,
+      "type": "bedroom"
+    },
+    {
+      "name": "Toilet 1",
+      "x": 11.375,
+      "y": 0.75,
+      "width": 4.0,
+      "height": 7.58,
+      "type": "bathroom"
+    },
+    {
+      "name": "Toilet 2",
+      "x": 15.75,
+      "y": 0.75,
+      "width": 9.25,
+      "height": 4.5,
+      "type": "bathroom"
+    },
+    {
+      "name": "Store",
+      "x": 20.25,
+      "y": 5.625,
+      "width": 5.0,
+      "height": 4.0,
+      "type": "utility"
+    },
+    {
+      "name": "Bedroom 2",
+      "x": 0.75,
+      "y": 12.125,
+      "width": 10.25,
+      "height": 10.0,
+      "type": "bedroom"
+    },
+    {
+      "name": "Kitchen",
+      "x": 16.42,
+      "y": 10.0,
+      "width": 8.83,
+      "height": 8.0,
+      "type": "kitchen"
+    },
+    {
+      "name": "Hall",
+      "x": 16.0,
+      "y": 18.67,
+      "width": 9.25,
+      "height": 12.58,
+      "type": "living"
+    },
+    {
+      "name": "Staircase",
+      "x": 0.75,
+      "y": 22.75,
+      "width": 10.67,
+      "height": 8.5,
+      "type": "utility"
+    }
+  ],
+  "walls": [
+    {"start": [0, 0], "end": [26, 0], "thickness": 0.75},
+    {"start": [26, 0], "end": [26, 32], "thickness": 0.75},
+    {"start": [26, 32], "end": [0, 32], "thickness": 0.75},
+    {"start": [0, 32], "end": [0, 0], "thickness": 0.75},
+    {"start": [11, 0.75], "end": [11, 22.5], "thickness": 0.375},
+    {"start": [0.75, 11.75], "end": [11, 11.75], "thickness": 0.375},
+    {"start": [0.75, 22.5], "end": [11, 22.5], "thickness": 0.375},
+    {"start": [15.375, 0.75], "end": [15.375, 10], "thickness": 0.375},
+    {"start": [15.75, 5.25], "end": [25.25, 5.25], "thickness": 0.375},
+    {"start": [20.25, 5.25], "end": [20.25, 10], "thickness": 0.375},
+    {"start": [20.25, 10], "end": [25.25, 10], "thickness": 0.375},
+    {"start": [15.75, 18.375], "end": [25.25, 18.375], "thickness": 0.375},
+    {"start": [15.625, 18.375], "end": [15.625, 31.25], "thickness": 0.375}
+  ],
+  "doors": [
+    {"x": 13.0, "y": 32.0, "width": 4.0, "is_main": true, "label": "Main Entrance"},
+    {"x": 11.0, "y": 10.0, "width": 3.0, "room": "Bedroom 1"},
+    {"x": 11.0, "y": 13.0, "width": 3.0, "room": "Bedroom 2"},
+    {"x": 12.0, "y": 8.33, "width": 2.5, "room": "Toilet 1"},
+    {"x": 15.75, "y": 5.0, "width": 2.5, "room": "Toilet 2"},
+    {"x": 20.25, "y": 8.0, "width": 2.5, "room": "Store"},
+    {"x": 16.0, "y": 15.0, "width": 3.0, "room": "Kitchen"}
+  ],
+  "windows": [
+    {"x": 0, "y": 5.0, "width": 4.0, "dir": "y", "room": "Bedroom 1"},
+    {"x": 5.0, "y": 0, "width": 4.0, "dir": "x", "room": "Bedroom 1"},
+    {"x": 13.0, "y": 0, "width": 2.0, "dir": "x", "room": "Toilet 1"},
+    {"x": 18.0, "y": 0, "width": 2.0, "dir": "x", "room": "Toilet 2"},
+    {"x": 26.0, "y": 7.0, "width": 3.0, "dir": "y", "room": "Store"},
+    {"x": 26.0, "y": 14.0, "width": 4.0, "dir": "y", "room": "Kitchen"},
+    {"x": 26.0, "y": 25.0, "width": 4.0, "dir": "y", "room": "Hall"},
+    {"x": 20.0, "y": 32.0, "width": 4.0, "dir": "x", "room": "Hall"},
+    {"x": 0, "y": 17.0, "width": 4.0, "dir": "y", "room": "Bedroom 2"},
+    {"x": 0, "y": 27.0, "width": 4.0, "dir": "y", "room": "Staircase"}
+  ],
+  "furnitures": [
+    {"type": "king_bed", "x": 2.5, "y": 1.5, "width": 6.5, "height": 7.0, "rotation": 0, "room": "Bedroom 1"},
+    {"type": "king_bed", "x": 2.5, "y": 13.0, "width": 6.5, "height": 7.0, "rotation": 0, "room": "Bedroom 2"},
+    {"type": "sofa_set", "x": 19.5, "y": 19.5, "width": 5.0, "height": 2.0, "rotation": 0, "room": "Hall"},
+    {"type": "sofa_set", "x": 23.5, "y": 22.0, "width": 2.0, "height": 4.5, "rotation": 90, "room": "Hall"},
+    {"type": "tv_unit", "x": 18.5, "y": 30.5, "width": 4.5, "height": 0.75, "rotation": 0, "room": "Hall"},
+    {"type": "kitchen_platform", "x": 16.5, "y": 10.5, "width": 8.0, "height": 2.0, "room": "Kitchen"},
+    {"type": "kitchen_sink", "x": 24.0, "y": 11.0, "width": 1.5, "height": 1.5, "room": "Kitchen"},
+    {"type": "wc", "x": 14.0, "y": 6.0, "width": 1.5, "height": 2.0, "room": "Toilet 1"},
+    {"type": "wash_basin", "x": 11.5, "y": 6.0, "width": 1.5, "height": 1.5, "room": "Toilet 1"},
+    {"type": "wc", "x": 18.5, "y": 2.0, "width": 1.5, "height": 2.0, "room": "Toilet 2"},
+    {"type": "wash_basin", "x": 16.0, "y": 1.5, "width": 1.5, "height": 1.5, "room": "Toilet 2"}
+  ]
+}
